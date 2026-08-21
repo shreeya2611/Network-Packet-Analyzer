@@ -73,7 +73,6 @@ The Network Packet Analyzer provides a menu-driven interface for selecting packe
 
 The application captures network packets and displays information such as source IP, destination IP, protocol, and packet details.
 
-![Packet Capture](assets/packet-capture.png)
 
 ## Packet Capture Log
 
